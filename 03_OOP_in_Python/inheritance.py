@@ -22,3 +22,4 @@ cat = Cat("Whiskers")
 print(dog.speak())  # Buddy barks.
 print(cat.speak())  # Whiskers makes a sound. (inherited from Animal)
 print(cat.purr())   # Whiskers purrs.
+print(dog.name)    # Buddy
